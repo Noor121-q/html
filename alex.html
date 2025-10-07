@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adventure Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white font-sans">
+
+  <!-- Navbar -->
+  <header class="flex items-center justify-between px-10 py-5">
+    <h1 class="text-2xl font-bold text-sky-600">Campty</h1>
+    <nav class="hidden md:flex space-x-8 text-gray-700 font-medium">
+      <a href="#" class="hover:text-sky-500">Bookings</a>
+      <a href="#" class="hover:text-sky-500">Trekking Map</a>
+      <a href="#" class="hover:text-sky-500">Packages</a>
+      <a href="#" class="hover:text-sky-500">Instructor</a>
+      <a href="#" class="hover:text-sky-500">Contract</a>
+    </nav>
+    <button class="bg-sky-400 text-white px-5 py-2 rounded-full hover:bg-sky-500">
+      Want To Go
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="flex flex-col md:flex-row items-center justify-between px-10 py-12">
+    
+    <!-- Text Content -->
+    <div class="max-w-lg">
+      <h1 class="text-6xl font-extrabold text-gray-900 leading-tight">
+        It’s <span class="text-sky-500 bg-sky-100 px-3 rounded-xl">Time</span> To <br />
+        Adventure
+      </h1>
+      <p class="text-gray-600 mt-6">
+        Now you can enjoy camping anywhere and anytime, and of course it’s 
+        <span class="underline decoration-sky-400">safe</span> with us.
+      </p>
+      <button class="mt-6 bg-sky-400 text-white px-6 py-3 rounded-full font-semibold hover:bg-sky-500">
+        Book now →
+      </button>
+    </div>
+
+    <!-- Image Content -->
+    <div class="relative mt-10 md:mt-0">
+      <div class="w-[550px] h-[380px] overflow-hidden rounded-[60px] shadow-lg">
+        <img src="mountain.jpg" alt="Mountain" class="w-full h-full object-cover">
+      </div>
+
+      <!-- Tracking Badge -->
+      <div class="absolute top-4 right-4 bg-white shadow-md px-4 py-2 rounded-full flex items-center space-x-2">
+        <img src="https://cdn-icons-png.flaticon.com/512/456/456212.png" alt="Tracker" class="w-6 h-6 rounded-full">
+        <p class="text-sm text-gray-700 font-medium">12KM in 3 Days</p>
+      </div>
+
+      <!-- People Section -->
+      <div class="absolute -bottom-10 left-10 flex items-center space-x-3 bg-white rounded-full px-4 py-2 shadow-md">
+        <div class="flex -space-x-2">
+          <img src="https://randomuser.me/api/portraits/women/1.jpg" class="w-8 h-8 rounded-full border-2 border-white" />
+          <img src="https://randomuser.me/api/portraits/men/2.jpg" class="w-8 h-8 rounded-full border-2 border-white" />
+          <img src="https://randomuser.me/api/portraits/men/3.jpg" class="w-8 h-8 rounded-full border-2 border-white" />
+        </div>
+        <p class="text-gray-700 text-sm font-semibold">100k+ explored</p>
+      </div>
+    </div>
+
+  </section>
+
+</body>
+</html>

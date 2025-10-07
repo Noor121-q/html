@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>none</title>
+</head>
+ <script src="https://cdn.tailwindcss.com"></script>
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="main" class="w-full h-screen ">
+        <nav class="flex flex-row w-full h-20 justify-between bg-blue-400">
+        <div class=" flex flex-row pt-8  ml-6 ">
+            <a href="#"> <img class="w-30 h-10" src="php.jpg.png"  alt=""></a>
+            <h2 class="w-20 h-12 ml-2 text-2xl">Phoenix</h2>
+        </div>
+      <div class="relative w-full sm:w-3/4 md:w-1/2 lg:w-1/3 mt-8 h-10 px-4">
+  <i class="fa-solid fa-magnifying-glass absolute left-7 top-1/2 transform -translate-y-1/2 text-gray-500 hidden sm:block sm:text-base"></i>
+  <input type="text" placeholder="Search..." class="border-2 border-black pl-10 pr-3 py-2 rounded-2xl w-full text-sm hidden sm:block sm:text-base" />
+</div>
+
+<div class="flex flex-row mt-10  ">
+    <i class="fa-regular fa-moon  "></i>
+   <i class="fa-solid fa-magnifying-glass h-8 w-8"></i>
+    <i class="fa-regular fa-bell h-8 w-8 "></i>
+    <i class="fa-solid fa-bars h-8 w-8 "></i>
+    <i class="fa-regular fa-circle-user h-8 w-8 "></i>
+</div>
+</nav>
+        <div class="flex flex-row ">
+        <div class="flex flex-col h-[100vh] w-[30%] bg-pink-200    max-w-md h-[85vh] md:h-[100vh] lg:h-[100vh] border-2 border-black overflow-y-auto text-sm hidden md:block sm:text-base"> 
+            <div class="flex flex-row ">
+            <i class="fa-regular fa-clock py-5 ml-2"></i>
+            <a href="#" class="text-1xl font-bold ml-2 pt-4 ">Home</a>
+            <button>
+            <i class="fa-solid fa-angle-down px-24 pt-5"></i></button>
+            </div>
+           <nav class="mt-2 space-y-2">
+        <a href="#" class="block ml-6">E-commerce</a>
+        <a href="#" class="block ml-6">Project Management</a>
+        <a href="#" class="block ml-6">CRM</a>
+        <a href="#" class="block ml-6">Travel Agency</a>
+        <div class="flex items-center ml-6">
+          <a href="#">Stock</a>
+          <span class="ml-2 text-red-400">new</span>
+        </div>
+        <a href="#" class="block ml-6">Social Feed</a>
+      </nav>
+            <div class="flex flex-row">
+                <i class="fa-solid fa-cart-shopping py-5 ml-2"></i>
+            <a class="text-1xl font-bold ml-2 pt-4 " href="#">E-Commerce</a>
+             <i class="fa-solid fa-angle-down px-16 pt-5"></i>
+            </div>
+            <nav class="mt-2 space-y-2">
+            <a href="#" class="block ml-6">Add Products</a>
+            <a href="#" class="block ml-6">Products</a>
+            <a href="#" class="block ml-6">Customer</a>
+            <a href="#" class="block ml-6">Customer Details</a>
+            <a href="#" class="block ml-6">Order</a>
+            <a href="#" class="block ml-6">Order Details</a>
+            <a href="#" class="block ml-6">Refund</a>
+            </nav>
+            <div>
+                <i class="fa-solid fa-phone py-5 ml-2"></i>
+            <a href="#"class="text-1xl font-bold ml-2 pt-4 " >CRM</a>
+            <i class="fa-solid fa-angle-down px-24 pt-2"></i>
+            </div>
+            <nav class="mt-2 space-y-2">
+            <a href="#" class="block ml-6">Analytics</a>
+            <a href="#" class="block ml-6">Deals</a>
+            <a href="#" class="block ml-6">Deals Details</a>
+            <a href="#" class="block ml-6">Leads </a>
+            <a href="#" class="block ml-6">Reports</a>
+            <a href="#" class="block ml-6">Reports Details</a>
+            <a href="#" class="block ml-6">Add Contacts</a>
+            </nav>
+             <div class="flex flex-row">
+                <i class="fa-regular fa-newspaper py-5 ml-2"></i>
+            <a class=" font-bold ml-2 pt-4 w-full " href="#">Project Management</a>
+             <i class="fa-solid fa-angle-down py-5 pr-20"></i>
+              <div class="bg-red-500 text-white rounded-full px-2 py-0.5 text-xs ml-16 mt-5">New</div>
+            </div>
+            <nav class="mt-2 space-y-2">
+            <a href="#" class="block ml-6">Create New</a>
+            <a href="#" class="block ml-6">Project List View</a>
+            <a href="#" class="block ml-6">Project Card View</a>
+            <a href="#" class="block ml-6">Project Board View</a>
+            <a href="#" class="block ml-6">Todo List</a>
+            <a href="#" class="block ml-6">Project Details</a>
+            </nav>
+             <div class="flex flex-row">
+                <i class="fa-solid fa-plane-departure py-5 ml-2"></i>
+            <a class=" font-bold ml-2 pt-4 w-full " href="#">Travel</a>
+             <i class="fa-solid fa-angle-down py-5 pr-20"></i>
+            </div>
+            <nav class="mt-2 space-y-2">
+            <a href="#" class="block ml-6">Landing</a>
+            <a href="#" class="block ml-6">Hotels</a>
+            <a href="#" class="block ml-6">Admin</a>
+            <a href="#" class="block ml-6">Customer</a>
+            <a href="#" class="block ml-6">Flights</a>
+            <a href="#" class="block ml-6">Homepage</a>
+            <a href="#" class="block ml-6">Booking</a>
+            <a href="#" class="block ml-6">Payments</a>
+            <a href="#" class="block ml-6">Trips</a>
+             <a href="#" class="block ml-6">Homepage</a>
+            <a href="#" class="block ml-6">Trip Details</a>
+            <a href="#" class="block ml-6">Checkout</a>
+            </nav>
+            <div class="flex flex-row">
+            <i class="fa-solid fa-dollar-sign py-5 ml-2"></i>           
+            <a class=" font-bold ml-2 pt-4 w-full " href="#">Stocks</a>
+             <i class="fa-solid fa-angle-down py-5 pr-20"></i>
+            </div>
+             <nav class="mt-2 space-y-2">
+           <a href="#" class="block ml-6">Stocks Details</a>
+            <a href="#" class="block ml-6">Portfolio</a>
+            <a href="#" class="block ml-6">Watchlist</a>
+            </nav>
+            <div class="flex flex-row">
+            <i class="fa-solid fa-message py-5 ml-2"></i>         
+            <a class=" font-bold ml-2 pt-4 w-full " href="#">Chats</a>
+             <i class="fa-solid fa-angle-down py-5 pr-20"></i>
+            </div>
+             <div class="flex flex-row">
+            <i class="fa-solid fa-envelope py-5 ml-2"></i>         
+            <a class=" font-bold ml-2 pt-4 w-full " href="#">Emails</a>
+             <i class="fa-solid fa-angle-down py-5 pr-20"></i>
+            </div>
+             <nav class="mt-2 space-y-2">
+           <a href="#" class="block ml-6">Inbox</a>
+            <a href="#" class="block ml-6">Emails Details</a>
+            <a href="#" class="block ml-6">Compose</a>
+            </nav>
+            <div class="flex flex-row">
+            <i class="fa-solid fa-bookmark py-5 ml-2 "></i>      
+            <a class=" font-bold ml-2 pt-4 w-full " href="#">Events</a>
+             <i class="fa-solid fa-angle-down py-5 pr-20"></i>
+              <div class="bg-red-500 text-white rounded-full px-2 py-0.5 text-xs ml-16 mt-5">New</div>
+            </div>
+             <nav class="mt-2 space-y-2">
+           <a href="#" class="block ml-6">Create an Event</a>
+            <a href="#" class="block ml-6">Event Details</a>
+            </nav>
+            <div class="flex flex-row">
+            <i class="fa-brands fa-flipboard py-5 ml-2"></i>     
+            <a class=" font-bold ml-2 pt-4 w-full " href="#">Kanban</a>
+             <i class="fa-solid fa-angle-down py-5 pr-20"></i>
+              <div class="bg-red-500 text-white rounded-full px-2 py-0.5 text-xs ml-16 mt-5">New</div>
+            </div>
+             <nav class="mt-2 space-y-2">
+           <a href="#" class="block ml-6">Kanban</a>
+            <a href="#" class="block ml-6">Boards</a>
+            <a href="#" class="block ml-6">Create Boards</a>
+            </nav>
+            <div class="flex flex-row">
+            <i class="fa-solid fa-chart-gantt py-5 ml-2"></i>      
+            <a class=" font-bold ml-2 pt-4 w-full " href="#">Gantt Chart</a>
+            </div>
+            
+             <nav class="mt-2 space-y-2">
+           <a href="#" class="block ml-6">Profile</a>
+            <a href="#" class="block ml-6">Setting</a>
+            </nav>   
+            <div class="flex flex-row">
+            <i class="fa-regular fa-folder py-5 "></i>     
+            <a class=" font-bold ml-2 pt-4 w-full " href="#">File Manager</a>
+             <i class="fa-solid fa-angle-down py-5 pr-20"></i>
+             <div class="bg-red-500 text-white rounded-full px-2 py-0.5 text-xs ml-16 mt-5">New</div>
+            </div> 
+             <nav class="mt-2 space-y-2">
+            <a href="#" class="block ml-6">Add Products</a>
+            <a href="#" class="block ml-6">Products</a>
+            <a href="#" class="block ml-6">Customer</a>
+            <a href="#" class="block ml-6">Customer Details</a>
+            <a href="#" class="block ml-6">Order</a>
+            <a href="#" class="block ml-6">Order Details</a>
+            <a href="#" class="block ml-6">Refund</a>
+            </nav>
+
+
+ <div class="  w-64 flex flex-row"></div>
+        </div>
+       <div class="bg-white h-full w-[100%]"> 
+    <div class="flex flex-col h-[10%] w-full">
+        <h1 class="text-4xl font-bold mt-8 px-8">Ecommerce Dashboard</h1>
+        <p class="mb-4 px-8">Here's what's going on at your bussiness right now</p>
+    </div>
+    <div class="flex gap-10 px-8 ">
+        <div class="flex gap-6">
+        <img class=" h-16 w-16" src="starli.jpg" alt="">
+        <div>
+            <h3 class="text-2xl font-bold">57 New orders</h3>
+            <p>Awaiting processing</p>
+        </div>
+        </div>
+        <div class="flex gap-6">
+            <img class=" h-16  w-16" src="pauseli.jpg" alt="">
+            <div>
+            <h3 class="text-2xl font-bold">5 orders</h3>
+            <p>On Hold</p>
+        </div>
+        </div>
+        <div class="flex gap-6">
+        <img class="h-16 w-16" src="canceli.jpg" alt="">
+            <div>
+            <h3 class="text-2xl font-bold">15 Products</h3>
+            <p>Out of Stock</p>
+        </div>
+
+        </div>
+        
+    </div>
+    <hr class="mt-6">
+    <div class="flex flex-row  h-[30%] w-[80%] mt-10  justify-between   rounded-lg border-blue ">
+        <div>
+        <h1 class=" mt-4 px-8 font-bold text-3xl">Total Sell</h1>
+        <p class="mt-2 px-8">Payment received across all channels</p>
+            </div>
+            <div>
+                 <div id="total-btn">
+            <select
+              class="border rounded border-neutral-300 focus:shadow-md focus:outline-none focus:ring-2 focus:ring-blue-400 mt-4 px-20 py-1"
+            >
+              <option disabled selected>March1-31,2022</option>
+              <option>March1-31,2022</option>
+              <option>March1-31,2022</option>
+              <option>March1-31,2022</option>
+            </select>
+          </div>
+        </div>
+            </div>  
+            <div   class="w-[95%] h-[80vh] flex items-center justify-center ml-7">
+                <img src="graph.png" alt="">
+            </div>
+         <div
+          id="card1"
+          class="w-full flex justify-around max-md:flex-col max-md:gap-4 md:flex-col md:gap-4 md:items-center lg:flex-row max-md:items-center"
+        >
+          <div
+            class="bg-white w-[45%] h-[55vh] max-md:h-[53vh] max-sm:w-[98%] max-md:w-[90%] md:w-[90%] lg:w-[45%] rounded flex flex-col"
+          >
+            <div id="orders" class="flex justify-around">
+              <div class="flex gap-5">
+                <div>
+                  <h1 class="text-xl font-bold">Total Orders</h1>
+                  <p class="text-sm text-neutral-500">Last 7 days</p>
+                </div>
+                <div>
+                   <button class="px-4 text-orange-600 rounded-xl bg-amber-100">
+                    -6.8
+                  </button>
+                </div>
+              </div>
+              <div><p class="text-xl font-bold">16276</p></div>
+            </div>
+            <div class="flex justify-center">
+              <img class="w-[30%] h-[20vh]" src="gp1.png" alt="" />
+            </div>
+            <div id="52M" class="flex flex-col gap-3 py-13">
+              <div id="52" class="flex gap-5">
+                <div class="flex gap-2 w-[80%] px-10">
+                  <button class="px-5 bg-blue-700"></button>
+                  <p class="text-sm">completed</p>
+                </div>
+                <div>52%</div>
+              </div>
+
+              <div id="52" class="flex">
+                <div class="flex gap-2 w-[85%] px-10">
+                  <button class="px-5 bg-neutral-300"></button>
+                  <p class="text-sm">Pending Payment</p>
+                </div>
+                <div>48%</div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-white w-[45%] h-[55vh] max-md:h-[53vh] max-sm:w-[98%] max-md:w-[90%] md:w-[90%] lg:w-[45%] rounded"
+          >
+            <div id="orders" class="flex justify-around">
+              <div class="flex gap-5">
+                <div>
+                  <h1 class="text-xl font-bold">Total Orders</h1>
+                  <p class="text-sm text-neutral-500">Last 7 days</p>
+                </div>
+                <div>
+                  <button class="px-4 text-orange-600 rounded-xl bg-amber-100">
+                    -6.8
+                  </button>
+                </div>
+              </div>
+              <div><p class="text-xl font-bold">16276</p></div>
+            </div>
+            <div class="flex justify-center">
+              <img class="w-[30%] h-[20vh]" src="gp1.png" alt="" />
+            </div>
+            <div id="52M" class="flex flex-col gap-3 py-13">
+              <div id="52" class="flex gap-5">
+                <div class="flex gap-2 w-[80%] px-10">
+                  <button class="px-5 bg-blue-700"></button>
+                  <p class="text-sm">completed</p>
+                </div>
+                <div>52%</div>
+              </div>
+
+              <div id="52" class="flex">
+                <div class="flex gap-2 w-[85%] px-10">
+                  <button class="px-5 bg-neutral-300"></button>
+                  <p class="text-sm">Pending Payment</p>
+                </div>
+                <div>48%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          id="card2"
+          class="w-full flex justify-around max-md:flex-col max-md:gap-4 py-4 md:flex-col md:gap-4 md:items-center lg:flex-row max-md:items-center"
+        >
+          <div
+            class="bg-white w-[45%] h-[55vh] max-md:h-[53vh] max-sm:w-[98%] max-md:w-[90%] md:w-[90%] lg:w-[45%] rounded"
+          >
+            <div id="orders" class="flex justify-around">
+              <div class="flex gap-5">
+                <div>
+                  <h1 class="text-xl font-bold">Total Orders</h1>
+                  <p class="text-sm text-neutral-500">Last 7 days</p>
+                </div>
+                <div>
+                  <button class="px-4 text-orange-600 rounded-xl bg-amber-100">
+                    -6.8
+                  </button>
+                </div>
+              </div>
+              <div><p class="text-xl font-bold">16276</p></div>
+            </div>
+            <div class="flex justify-center">
+              <img class="w-[30%] h-[20vh]" src="gp1.png" alt="" />
+            </div>
+            <div id="52M" class="flex flex-col gap-3 py-13">
+              <div id="52" class="flex gap-5">
+                <div class="flex gap-2 w-[80%] px-10">
+                  <button class="px-5 bg-blue-700"></button>
+                  <p class="text-sm">completed</p>
+                </div>
+                <div>52%</div>
+              </div>
+
+              <div id="52" class="flex">
+                <div class="flex gap-2 w-[85%] px-10">
+                  <button class="px-5 bg-neutral-300"></button>
+                  <p class="text-sm">Pending Payment</p>
+                </div>
+                <div>48%</div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-white w-[45%] h-[55vh] max-md:h-[53vh] max-sm:w-[98%] max-md:w-[90%] md:w-[90%] lg:w-[45%] rounded"
+          >
+            <div id="orders" class="flex justify-around">
+              <div class="flex gap-5">
+                <div>
+                  <h1 class="text-xl font-bold">Total Orders</h1>
+                  <p class="text-sm text-neutral-500">Last 7 days</p>
+                </div>
+                <div>
+                  <button class="px-4 text-orange-600 rounded-xl bg-amber-100">
+                    -6.8
+                  </button>
+                </div>
+              </div>
+              <div><p class="text-xl font-bold">16276</p></div>
+            </div>
+            <div class="flex justify-center">
+              <img class="w-[30%] h-[20vh]" src="gp1.png" alt="" />
+            </div>
+            <div id="52M" class="flex flex-col gap-3 py-13">
+              <div id="52" class="flex gap-5">
+                <div class="flex gap-2 w-[80%] px-10">
+                  <button class="px-5 bg-blue-700"></button>
+                  <p class="text-sm">completed</p>
+                </div>
+                <div>52%</div>
+              </div>
+
+              <div id="52" class="flex">
+                <div class="flex gap-2 w-[85%] px-10">
+                  <button class="px-5 bg-neutral-300"></button>
+                  <p class="text-sm">Pending Payment</p>
+                </div>
+                <div>48%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          id="latest"
+          class="flex justify-around w-full max-lg:flex-col max-lg:h-[20vh] h-[10vh]"
+        >
+          <div
+            id="1"
+            class="max-lg:flex-col max-lg:flex max-lg:justify-center max-lg:items-center"
+          >
+            <h1 class="text-2xl font-bold">Latest Reviews</h1>
+            <p class="text-neutral-500">Payment received across all channels</p>
+          </div>
+          <div
+            id="2"
+            class="flex gap-3 h-[6vh] justify-center items-center max-lg:py-0 py-7"
+          >
+            <div
+              id="input"
+              class="flex max-sm:w-[30vw] flex-row items-center w-[23vw] focus-within:border-blue-500 focus-within:ring-2 focus-within:ring-blue-300 border-1 p-0.5 rounded border-gray-400"
+            >
+              <i class="fas fa-search text-black ml-4"></i>
+              <input
+                type="text"
+                placeholder="search"
+                class="outline-none w-full pl-3"
+              />
+            </div>
+  
+       </div>
+       </div>
+    </div>
+</body>
+</html>

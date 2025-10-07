@@ -1,0 +1,7 @@
+@import "tailwindcss";
+ .a{
+    h-[30px;]
+    w-[30px;]
+    m-10px;
+ }
+

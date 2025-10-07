@@ -1,0 +1,80 @@
+#one{
+    height: 50px;
+    width: 200px;
+    color: black);
+    background-color: rgb(219, 159, 159);
+    border: 2px black solid;
+       transform: rotate(10deg);
+        text-align: center;
+
+}
+#two{
+    height: 50px;
+    width: 200px;
+    color: black);
+    background-color: blue;
+    border: 2px black solid;
+   transform: rotate(15deg);
+ text-align: center;
+}
+#three{
+    height: 50px;
+    width: 200px;
+    color: black);
+    background-color: pink;
+    border: 2px black solid;
+       transform: rotate(20deg);
+ text-align: center;
+}
+#four{
+    height: 50px;
+    width: 200px;
+    color: black);
+    background-color: red;
+    border: 2px black solid;
+       transform: rotate(25deg);
+ text-align: center;
+
+}
+#five{
+    height: 50px;
+    width: 200px;
+    color: black);
+    background-color: yellow;
+    border: 2px black solid;
+       transform: rotate(28deg);
+        text-align: center;
+
+}
+
+*{
+    margin-bottom: 30px;
+    padding-top: 30px;
+   
+   
+}
+#one:hover {
+    background-color: blanchedalmond;
+
+}
+#two:hover {
+    
+    background-color: antiquewhite;
+}
+#three:hover {
+    background-color: yellow;
+}
+#four:hover {
+    background-color: brown;
+}
+#five:hover {
+    background-color: pink;
+    
+}
+.a:hover{
+    transition: 10s;
+     background-color: blue;
+   margin-top: 50px;
+  border-radius: 1%;
+  transform: skew(90degs);
+}

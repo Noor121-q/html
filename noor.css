@@ -1,0 +1,20 @@
+.a {
+    height:100px ;
+    width:100px ;
+    background-color: pink;
+    border: 2px solid black;
+    border-radius: 50%;
+    display: inline-block;
+    transition: margin-top 7s;
+    margin: auto;
+    margin-top: 10px;
+
+
+}
+div:hover {
+    background-color: blue;
+   margin-top: 500px;
+  border-radius: 1%;
+}
+
+

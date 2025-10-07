@@ -1,0 +1,220 @@
+.main{
+    width: 100%;
+    /* height: 100vh; */
+  background-color: cornsilk;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.chart{
+    display: flex;
+    width: 100%;
+    height: 40%; 
+    
+}
+.chart1{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    width: 100%;
+    height: 40%;
+    
+}
+.box1{
+    width: 50%;
+    height: 100%;
+    background-color: red;
+    text-align: center;
+}
+.title1{
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black; 
+    text-align: center;
+}
+.price1{
+    font-size: 24px;
+    font-weight: bolder;
+    text-decoration: none;
+    color: blue;
+    text-align: center;
+}
+.box2{
+     width: 50%;
+    height: 100%;
+    background-color: yellow;
+    text-align: center;
+}
+.title2{
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black; 
+    text-align: center;
+}
+.price2{
+    font-size: 24px;
+    font-weight: bolder;
+    text-decoration: none;
+    color: blue;
+    text-align: center;
+}
+.box3{
+ width: 50%;
+     height: 100%;
+    background-color:rgb(180, 180, 194);
+    text-align: center;
+}
+.title3{
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black; 
+    text-align: center;
+}
+.price3{
+    font-size: 24px;
+    font-weight: bolder;
+    text-decoration: none;
+    color: blue;
+    text-align: center;
+}
+.box4{
+    width: 50%;
+    height: 100%;
+    background-color: green;
+    text-align: center;
+}
+.title4{
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black; 
+    text-align: center;
+}
+.price4{
+    font-size: 24px;
+    font-weight: bolder;
+    text-decoration: none;
+    color: blue;
+    text-align: center;
+}
+.chart2{
+    width: 30%;
+    height: 98%;
+    
+    
+}
+.chart2 img{
+    width: 300px;
+    height: 100%;
+    background-color: blue;
+    justify-content: center;
+}
+.pic1{
+    width: 50px;
+    height: 300px;
+    text-align: center;
+}
+ 
+
+.chart3{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    width: 100%;
+    height: 30vh;
+    margin-top: 10px;
+}
+.box5{
+    width: 50%;
+    height: 100%;
+    background-color:rgb(214, 214, 232);
+    text-align: center;
+}
+.box6{
+    width: 50%;
+    height: 100%;
+    background-color:rgb(241, 28, 28);
+    text-align: center;
+}
+.box7{
+    width: 50%;
+    height: 100%;
+    background-color:rgb(98, 98, 197);
+    text-align: center;
+}
+.box8{
+    width: 50%;
+    height: 100%;
+    background-color:peru;
+    text-align: center;
+}
+ img{
+    width: 150px;
+    height: 250px;
+}
+.main2{
+   width: 100%;
+    height: 40%; 
+   margin-top: 10px;
+   display: flex;
+   flex-direction: row;
+   gap: 10px;
+}
+ .g1{
+width: 49%;
+height: 55vh;
+align-items: center;
+ }
+  .g1 img{
+    width: 100%;
+    height: 100%;
+    background-color: blue;
+    justify-content: center;
+}
+  .g2{
+width: 49%;
+height: 55vh;
+ }
+ .g2 img{
+    width: 100%;
+    height: 100%;
+    background-color: blue;
+    justify-content: center;
+}
+@media screen and (max-width: 768px) {
+    .chart{
+        flex-direction: column;
+        height: auto;
+    }
+    .chart1{
+        flex-direction: column;
+        height: auto;
+    }
+    .chart01{
+        width: 100%;
+    }
+    .chart001{
+        width: 100%;
+    }
+    .chart3{
+        flex-direction: column;
+        height: auto;
+    }
+    .main2{
+        flex-direction: column;
+        height: auto;
+    }
+    .g1, .g2{
+        width: 100%;
+        height: auto;
+    }
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

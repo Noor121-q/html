@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesla</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap');
+        body {
+            font-family: 'Montserrat', 'Gotham SSm A', 'Gotham SSm B', Helvetica, Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+        .car-section {
+            scroll-snap-align: start;
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+        }
+        .tesla-black {
+            background-color: #171a20;
+        }
+        .tesla-red {
+            background-color: #e82127;
+        }
+        .fade-in {
+            animation: fadeIn 1s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed w-full py-4 z-50 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex justify-between items-center">
+            <!-- Tesla Logo -->
+            <div class="w-32 text-white">
+                <svg viewBox="0 0 342 35" xmlns="http://www.w3.org/2000/svg" class="fill-current">
+                    <path d="M0 .1a9.7 9.7 0 0 0 7 7h11l.5.1v27.6h6.8V7.3L26 7h11a9.8 9.8 0 0 0 7-7H0zm238.6 0h-6.8v34.8H263a9.7 9.7 0 0 0 6-6.8h-30.3V0zm-52.3 6.8c3.6-1 6.6-3.8 7.4-6.9l-38.1.1v20.6h31.1v7.2h-24.4a13.6 13.6 0 0 0-8.7 7h39.9v-28h-9.2zm117.6 28h6.7v-14h24.6v14h6.7v-21h-38zM85.3 7h26a9.6 9.6 0 0 0 7.1-7H78.3a9.6 9.6 0 0 0 7 7zm0 13.8h26a9.6 9.6 0 0 0 7.1-7H78.3a9.6 9.6 0 0 0 7 7zm0 14.1h26a9.6 9.6 0 0 0 7.1-7H78.3a9.6 9.6 0 0 0 7 7zM308.5 7h26a9.6 9.6 0 0 0 7-7h-40a9.6 9.6 0 0 0 7 7z" />
+                </svg>
+            </div>
+
+            <!-- Center Menu -->
+            <div class="hidden lg:flex space-x-8 text-sm font-medium text-white">
+                <a href="#" class="hover:bg-white/10 py-1 px-3 rounded">Model S</a>
+                <a href="#" class="hover:bg-white/10 py-1 px-3 rounded">Model 3</a>
+                <a href="#" class="hover:bg-white/10 py-1 px-3 rounded">Model X</a>
+                <a href="#" class="hover:bg-white/10 py-1 px-3 rounded">Model Y</a>
+                <a href="#" class="hover:bg-white/10 py-1 px-3 rounded">Solar Roof</a>
+                <a href="#" class="hover:bg-white/10 py-1 px-3 rounded">Solar Panels</a>
+                <a href="#" class="hover:bg-white/10 py-1 px-3 rounded">Powerwall</a>
+            </div>
+
+            <!-- Right Menu -->
+            <div class="flex space-x-6 items-center text-white">
+                <div class="hidden md:flex space-x-6 text-sm font-medium">
+                    <a href="#" class="hover:bg-white/10 py-1 px-3 rounded">Shop</a>
+                    <a href="#" class="hover:bg-white/10 py-1 px-3 rounded">Account</a>
+                </div>
+                <button class="hover:bg-white/10 py-1 px-3 rounded text-sm font-medium" id="menu-btn">Menu</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Side Menu (Hidden by default) -->
+    <div class="fixed right-0 top-0 h-full w-80 bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300" id="side-menu">
+        <div class="p-6">
+            <div class="flex justify-end">
+                <button class="text-gray-500 hover:text-gray-700" id="close-menu">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+            </div>
+            <div class="mt-8 space-y-6">
+                <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Model S</a>
+                <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Model 3</a>
+                <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Model X</a>
+                <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Model Y</a>
+                <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Solar Roof</a>
+                <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Solar Panels</a>
+                <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Powerwall</a>
+                <div class="border-t pt-4 mt-4">
+                    <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Existing Inventory</a>
+                    <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Used Inventory</a>
+                    <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Trade-In</a>
+                    <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Test Drive</a>
+                    <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Insurance</a>
+                    <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Cybertruck</a>
+                    <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Roadster</a>
+                    <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Semi</a>
+                    <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Charging</a>
+                    <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Commercial Energy</a>
+                    <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Utilities</a>
+                    <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Find Us</a>
+                    <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Support</a>
+                    <a href="#" class="block py-2 text-gray-700 hover:bg-gray-100 px-4 rounded">Investor Relations</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Model S Section -->
+    <section class="car-section bg-[url('https://digitalassets.tesla.com/tesla-contents/image/upload/h_1800,w_2880,c_fit,f_auto,q_auto:best/Homepage-Model-S-Desktop-LHD')] bg-cover bg-center">
+        <div class="h-full flex flex-col justify-between items-center pt-20 pb-10 fade-in">
+            <div class="text-center mt-16">
+                <h1 class="text-4xl md:text-5xl font-medium text-white">Model S</h1>
+                <p class="text-white text-lg mt-2">Plaid</p>
+            </div>
+            <div class="text-center w-full px-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto mb-6 text-white">
+                    <div>
+                        <div class="text-2xl font-medium">396 mi</div>
+                        <div class="text-sm">Range (EPA est.)</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-medium">1.99 s</div>
+                        <div class="text-sm">0-60 mph*</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-medium">200 mph</div>
+                        <div class="text-sm">Top Speed†</div>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row justify-center gap-6 mb-8">
+                    <button class="bg-[#3e6ae1] text-white px-16 py-2.5 rounded font-medium hover:bg-[#3457b1] transition">Order Now</button>
+                    <button class="bg-white/70 text-black px-16 py-2.5 rounded font-medium hover:bg-white/90 transition">Demo Drive</button>
+                </div>
+                <p class="text-white text-xs">*With rollout subtracted</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Model 3 Section -->
+    <section class="car-section bg-[url('https://digitalassets.tesla.com/tesla-contents/image/upload/h_1800,w_2880,c_fit,f_auto,q_auto:best/Homepage-Model-3-Desktop-LHD')] bg-cover bg-center">
+        <div class="h-full flex flex-col justify-between items-center pt-20 pb-10">
+            <div class="text-center mt-16">
+                <h1 class="text-4xl md:text-5xl font-medium text-white">Model 3</h1>
+                <p class="text-white text-lg mt-2">Lease starting at $399/mo</p>
+            </div>
+            <div class="text-center w-full px-6">
+                <div class="flex flex-col md:flex-row justify-center gap-6 mb-8">
+                    <button class="bg-[#3e6ae1] text-white px-16 py-2.5 rounded font-medium hover:bg-[#3457b1] transition">Order Now</button>
+                    <button class="bg-white/70 text-black px-16 py-2.5 rounded font-medium hover:bg-white/90 transition">Demo Drive</button>
+                </div>
+                <p class="text-white text-xs">*Excludes taxes and fees with price subject to change. Available in select states.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Model X Section -->
+    <section class="car-section bg-[url('https://digitalassets.tesla.com/tesla-contents/image/upload/h_1800,w_2880,c_fit,f_auto,q_auto:best/Homepage-Model-X-Desktop-LHD')] bg-cover bg-center">
+        <div class="h-full flex flex-col justify-between items-center pt-20 pb-10">
+            <div class="text-center mt-16">
+                <h1 class="text-4xl md:text-5xl font-medium text-white">Model X</h1>
+                <p class="text-white text-lg mt-2">Plaid</p>
+            </div>
+            <div class="text-center w-full px-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto mb-6 text-white">
+                    <div>
+                        <div class="text-2xl font-medium">333 mi</div>
+                        <div class="text-sm">Range (EPA est.)</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-medium">2.5 s</div>
+                        <div class="text-sm">0-60 mph*</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-medium">149 mph</div>
+                        <div class="text-sm">Top Speed</div>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row justify-center gap-6 mb-8">
+                    <button class="bg-[#3e6ae1] text-white px-16 py-2.5 rounded font-medium hover:bg-[#3457b1] transition">Order Now</button>
+                    <button class="bg-white/70 text-black px-16 py-2.5 rounded font-medium hover:bg-white/90 transition">Demo Drive</button>
+                </div>
+                <p class="text-white text-xs">*With rollout subtracted</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Model Y Section -->
+    <section class="car-section bg-[url('https://digitalassets.tesla.com/tesla-contents/image/upload/h_2400,w_2880,c_fit,f_auto,q_auto:best/Homepage-Model-Y-Global-Desktop')] bg-cover bg-center">
+        <div class="h-full flex flex-col justify-between items-center pt-20 pb-10">
+            <div class="text-center mt-16">
+                <h1 class="text-4xl md:text-5xl font-medium text-white">Model Y</h1>
+                <p class="text-white text-lg mt-2">Starting at $40,240</p>
+                <p class="text-white text-sm">After Federal Tax Credit</p>
+            </div>
+            <div class="text-center w-full px-6">
+                <div class="flex flex-col md:flex-row justify-center gap-6 mb-8">
+                    <button class="bg-[#3e6ae1] text-white px-16 py-2.5 rounded font-medium hover:bg-[#3457b1] transition">Order Now</button>
+                    <button class="bg-white/70 text-black px-16 py-2.5 rounded font-medium hover:bg-white/90 transition">Demo Drive</button>
+                </div>
+                <p class="text-white text-xs">*Price before incentives and savings is $47,740, excluding taxes and fees. Subject to change.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solar Panels Section -->
+    <section class="car-section bg-image(solarplate.jpg) bg-cover bg-center">
+        <div class="h-full flex flex-col justify-between items-center pt-20 pb-10">
+            <div class="text-center mt-16">
+                <h1 class="text-4xl md:text-5xl font-medium text-white">Solar Panels</h1>
+                <p class="text-white text-lg mt-2">Lowest Cost Solar Panels in America</p>
+            </div>
+            <div class="text-center w-full px-6">
+                <div class="flex flex-col md:flex-row justify-center gap-6 mb-8">
+                    <button class="bg-white/70 text-black px-16 py-2.5 rounded font-medium hover:bg-white/90 transition">Order Now</button>
+                    <button class="bg-dark/70 text-white px-16 py-2.5 rounded font-medium hover:bg-dark/90 transition">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solar Roof Section -->
+    <section class="car-section bg-[url('https://digitalassets.tesla.com/tesla-contents/image/upload/h_1800,w_2880,c_fit,f_auto,q_auto:best/Homepage-SolarRoof-D')] bg-cover bg-center">
+        <div class="h-full flex flex-col justify-between items-center pt-20 pb-10">
+            <div class="text-center mt-16">
+                <h1 class="text-4xl md:text-5xl font-medium text-white">Solar Roof</h1>
+                <p class="text-white text-lg mt-2">Produce Clean Energy From Your Roof</p>
+            </div>
+            <div class="text-center w-full px-6">
+                <div class="flex flex-col md:flex-row justify-center gap-6 mb-8">
+                    <button class="bg-white/70 text-black px-16 py-2.5 rounded font-medium hover:bg-white/90 transition">Order Now</button>
+                    <button class="bg-dark/70 text-white px-16 py-2.5 rounded font-medium hover:bg-dark/90 transition">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Powerwall Section -->
+    <section class="car-section bg-[url('https://digitalassets.tesla.com/tesla-contents/image/upload/h_1800,w_2880,c_fit,f_auto,q_auto:best/Homepage-Powerwall-D')] bg-cover bg-center">
+        <div class="h-full flex flex-col justify-between items-center pt-20 pb-10">
+            <div class="text-center mt-16">
+                <h1 class="text-4xl md:text-5xl font-medium text-white">Powerwall</h1>
+            </div>
+            <div class="text-center w-full px-6">
+                <div class="flex flex-col md:flex-row justify-center gap-6 mb-8">
+                    <button class="bg-white/70 text-black px-16 py-2.5 rounded font-medium hover:bg-white/90 transition">Order Now</button>
+                    <button class="bg-dark/70 text-white px-16 py-2.5 rounded font-medium hover:bg-dark/90 transition">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accessories Section -->
+    <section class="car-section bg-[url('https://digitalassets.tesla.com/tesla-contents/image/upload/h_1800,w_2880,c_fit,f_auto,q_auto:best/Homepage-Accessories-D')] bg-cover bg-center">
+        <div class="h-full flex flex-col justify-between items-center pt-20 pb-10">
+            <div class="text-center mt-16">
+                <h1 class="text-4xl md:text-5xl font-medium text-white">Accessories</h1>
+            </div>
+            <div class="text-center w-full px-6">
+                <div class="flex justify-center mb-8">
+                    <button class="bg-[#3e6ae1] text-white px-16 py-2.5 rounded font-medium hover:bg-[#3457b1] transition">Shop Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="tesla-black text-white py-8 text-center text-sm">
+        <ul class="flex flex-wrap justify-center gap-6 mb-6">
+            <li>Tesla © 2023</li>
+            <li><a href="#" class="hover:underline">Privacy & Legal</a></li>
+            <li><a href="#" class="hover:underline">Vehicle Recalls</a></li>
+            <li><a href="#" class="hover:underline">Contact</a></li>
+            <li><a href="#" class="hover:underline">Careers</a></li>
+            <li><a href="#" class="hover:underline">News</a></li>
+            <li><a href="#" class="hover:underline">Engage</a></li>
+            <li><a href="#" class="hover:underline">Locations</a></li>
+        </ul>
+    </footer>
+
+    <script>
+        // Simple scroll effect for navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            const nav = document.querySelector('nav');
+            const menuBtn = document.getElementById('menu-btn');
+            const closeMenu = document.getElementById('close-menu');
+            const sideMenu = document.getElementById('side-menu');
+            
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 50) {
+                    nav.classList.add('tesla-black');
+                    nav.classList.remove('bg-transparent');
+                } else {
+                    nav.classList.remove('tesla-black');
+                    nav.classList.add('bg-transparent');
+                }
+            });
+
+            // Menu functionality
+            menuBtn.addEventListener('click', function() {
+                sideMenu.classList.remove('translate-x-full');
+            });
+
+            closeMenu.addEventListener('click', function() {
+                sideMenu.classList.add('translate-x-full');
+            });
+
+            // Close menu when clicking outside
+            document.addEventListener('click', function(event) {
+                if (!sideMenu.contains(event.target) && event.target !== menuBtn) {
+                    sideMenu.classList.add('translate-x-full');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

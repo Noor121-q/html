@@ -1,0 +1,23 @@
+.anch{
+    display: flex;
+    color: black;
+    flex-direction: row;
+    
+    
+}
+.n1{
+  background-image: url(background.jpg.jpeg);
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+}
+.main{
+    height: 300px;
+    width: 800px;
+    background-color: bisque;
+    display: flex;
+    flex-direction: row;
+    
+}
